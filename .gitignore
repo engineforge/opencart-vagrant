@@ -1,0 +1,9 @@
+# .gitignore
+ssh_keys/
+backup/
+*.log
+public/
+*.zip
+storage/
+.vagrant/
+.env
